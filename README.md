@@ -91,6 +91,8 @@ Data Structures & Algorithms • Database Management • Web Development • Sup
 
 ## 💼 Experience & leadership
 
+- **AI & ML Engineer Intern, Infyro** (2 months): built the Infyro group website ([infyroinc.com](https://www.infyroinc.com/)) with React, Vite, Tailwind CSS and Framer Motion, and worked on Infyro AI Resume, a proposed career-readiness platform
+- **AI Engineer Intern, VDart** (2 months): worked across two projects, weather forecasting and Job Hub, a hiring platform with separate recruiter and candidate functions so each side has its own tools
 - **Secretary, Team Yuvenza** (college youth club): mentored members, defined project milestones and resolved logistical bottlenecks to improve event quality and student engagement
 - **Machine Learning Researcher & Developer**, Independent Projects: engineered the AirRisk Prediction system with supervised learning, and researched air quality models to identify key environmental variables for more reliable air-index prediction
 
