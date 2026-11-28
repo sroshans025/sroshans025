@@ -20,8 +20,6 @@
 
 ## 🌅 About me
 
-<img src="./assets/dog-pixel.png" alt="Pixel-art Border Collie" width="120" align="right"/>
-
 ```python
 class Roshan:
     role      = "AI & ML Engineering Student"
