@@ -97,7 +97,7 @@ Data Structures & Algorithms · Database Management · Computer Networks · Cybe
 | 🏦 **AgentLend AI** | Autonomous lending agent built at **Hackathon Galactica (WDK Edition)**: scores borrower risk on-chain and pays out USDT loans on its own | [Code](https://github.com/sroshans025/agentlend) |
 | 📄 **InterviewFilterer** | Scores and ranks up to 100 resumes against a job description, showing every skill gap | [Live](https://interviewfilterer.vercel.app) · [Code](https://github.com/sroshans025/interviewfilterer) |
 | 🌱 **Mental Health Predictor** | Wellbeing journal that estimates daily risk from the tone of your writing, sleep, screen time and steps | [Live](https://mentalhealthanalyzer-pink.vercel.app) · [Code](https://github.com/sroshans025/mentalhealthanalyzer) |
-| 🌫️ **AirRisk Prediction** | Forecasts PM2.5 and AQI 7 days ahead for Miami-Dade, modelling sea breeze and humidity | [Live](https://airriskprediction.vercel.app) · [Code](https://github.com/sroshans025/airriskprediction) |
+| 🌫️ **Ottawa County Air** | 14-day AQI forecast for Ottawa County, Oklahoma, built on five years of EPA monitor readings | [Live](https://ottawacountyair.vercel.app) · [Code](https://github.com/sroshans025/ottawacountyair) |
 | ❤️ **HealthRisk Predictor** | Heart disease, stroke and diabetes risk from eight measurements, with a what-if simulator | [Live](https://healthriskpredictor.vercel.app) · [Code](https://github.com/sroshans025/healthriskpredictor) |
 | ✅ **Task Manager** | Clean-architecture FastAPI with JWT auth | [Live](https://taskmanager-ruby-seven.vercel.app/) · [Code](https://github.com/sroshans025/taskmanager) |
 | ✉️ **PyMail** | Lightweight email sender over Gmail SMTP | [Live](https://pymail.vercel.app) · [Code](https://github.com/sroshans025/pymail) |
