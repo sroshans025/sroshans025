@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="./assets/typing-v4.svg" alt="Hi, I'm Roshan. AI & ML Engineering Student. Building AI you can trust, one model at a time." width="100%"/>
+  <img src="./assets/typing-v4.svg" alt="Hi, I'm Roshan. AI & ML Engineering Student. I study AI and ML, and I build things with it." width="100%"/>
 </div>
 
 <div align="center">
@@ -31,14 +31,14 @@ class Roshan:
     interests = ["Machine Learning", "NLP", "Computer Vision", "Nature", "Animal behaviour"]
 
     def motto(self):
-        return "Building AI you can trust, one model at a time."
+        return "I study AI and ML, and I build things with it."
 ```
 
 I like taking messy, real-world problems and turning them into models that explain their reasoning, then shipping them as products people can actually use.
 
 - 🐍 Started in early 2025 with Python courses from Cisco: first an email sender, then health-risk models
 - 🚀 By 2026: an autonomous lending agent at **Hackathon Galactica**, **MedGraph AI** for explainable medical imaging, and **VazhiAPI**, a financial-wellness platform that speaks Tamil
-- 💼 Two internships, at **VDart** and **Infyro**
+- 💼 Two internships, at **VDart Academy** and **Infyro**, and a year as an AI researcher at CIT's Centre of Excellence
 - 🧭 The thread through all of it: AI decisions that are easy to understand, and easy to question
 
 <img src="./assets/paws-v4.svg" alt="paw prints" width="100%"/>
@@ -106,10 +106,11 @@ Data Structures & Algorithms · Database Management · Computer Networks · Cybe
 
 ## 💼 Experience & leadership
 
-- **AI & ML Engineer Intern, Infyro** (2 months): built the Infyro group website ([infyroinc.com](https://www.infyroinc.com/)) with React, Vite, Tailwind CSS and Framer Motion, and worked on Infyro AI Resume, a proposed career-readiness platform
-- **AI Engineer Intern, VDart** (2 months): worked across two projects, weather forecasting and Job Hub, a hiring platform with separate recruiter and candidate functions so each side has its own tools
+- **AI Engineer Intern, Infyro** (Nov 2026 – now): built the Infyro group website ([infyroinc.com](https://www.infyroinc.com/)) with React, Vite, Tailwind CSS and Framer Motion, and working on Infyro AI Resume, a proposed career-readiness platform
+- **AI/ML Intern, VDart Academy** (Oct – Nov 2026): worked on two projects, weather forecasting and Job Hub, a hiring platform where recruiters and candidates each get their own set of tools
 - **Hackathon Galactica, WDK Edition** (2026): built AgentLend AI, an autonomous lending agent that reads a wallet's history, scores the risk with AWS Bedrock, pays out USDT on Ethereum Sepolia and explains every decision
-- **Secretary, Team Yuvenza** (CIT's youth club): mentor members, set milestones for club projects and sort out the logistics that keep events running smoothly
+- **AI Researcher, CoE, Chennai Institute of Technology** (Jun 2025 – May 2026): a year of AI and machine learning research at the college's Centre of Excellence, alongside my degree
+- **Secretary, Team Yuvenza** (Dec 2025 – now, CIT's youth club): mentor members, set milestones for club projects and handle a lot of the planning behind our events
 
 ## 🎓 Certifications
 
@@ -144,7 +145,7 @@ Data Structures & Algorithms · Database Management · Computer Networks · Cybe
 
 ## 🤝 Let's connect
 
-I'm looking for an entry-level **AI/ML** role where I can build products people trust. If you have an idea or an opportunity, reach out.
+I graduate in 2028. Right now I'm looking for **AI/ML** internships, and I'm always up for building something with other people. If you have an idea or an opportunity, say hi.
 
 <div align="center">
 
